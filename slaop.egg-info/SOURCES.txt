@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+setup.py
+slaop.egg-info/PKG-INFO
+slaop.egg-info/SOURCES.txt
+slaop.egg-info/dependency_links.txt
+slaop.egg-info/requires.txt
+slaop.egg-info/top_level.txt
+slaop_core/__init__.py
+slaop_core/context_monitor.py
+slaop_core/project_wisdom.py
+slaop_core/transcript_analyzer.py
